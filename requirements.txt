@@ -1,0 +1,7 @@
+pyvista>=0.49
+pyvista-timeseries @ git+https://github.com/dvat-oss-source/pyvista-timeseries.git
+trame-pyvista[jupyter]
+jupyterlab
+numpy
+requests
+tqdm
