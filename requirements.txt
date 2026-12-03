@@ -1,4 +1,5 @@
 pyvista>=0.49
+pyvista-zstd  # reads the compressed .pv frames
 pyvista-timeseries @ git+https://github.com/dvat-oss-source/pyvista-timeseries.git
 trame-pyvista[jupyter]
 jupyterlab
