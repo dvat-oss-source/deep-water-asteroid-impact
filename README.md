@@ -28,6 +28,9 @@ Cite the DOI when you share renders.
 
 ## Run it
 
+The notebook's first code cell installs every required library with `%pip`.
+Run it once and restart the kernel. To set up an environment from the shell instead:
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -50,8 +53,7 @@ All 331 frames take about 9.2 GiB in memory. The RAM cache helps only when the c
 holds the whole loop: with a smaller cap, sequential playback evicts each frame
 before it comes around again. On an M3 Pro (1200×700 window), the first loop ran at
 14 fps without the cache. With a 12 GiB cap, later loops ran at 39 fps and the
-process peaked at 6.3 GB RSS. `ram_cap` needs a pyvista-timeseries build that
-includes the RAM cache option.
+process peaked at 6.3 GB RSS. `ram_cap` needs pyvista-timeseries 0.2.0 or later.
 
 ## License
 
